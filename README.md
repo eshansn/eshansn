@@ -1,106 +1,68 @@
- <h1 align="center">Hey 👋, I'm Eshan</h1>
-<h3 align="center">ICT Undergraduate | Software Engineering Intern | Cybersecurity Enthusiast</h3>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=eshansn&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178693805%3Fu%3D1bac58d7c47151c1497702a2d289a4b30522f6fd%26v%3D4" alt="eshansn hero visual" />
+</p>
+
+<p align="center"><b>Eshan Sandev Nethmina</b> · Frontend or full-stack engineer<br/><sub>Hi I'm Eshan , Currently pursuing a BT (Hons) in ICT at Sir John Kotelawala Defense University.</sub></p>
+
+<p align="center"><a href="https://github.com/eshansn">GitHub</a> · <a href="https://www.eshannethmina.me/">Website</a></p>
+
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
 <p align="center">
-  Passionate about building secure, scalable, and user-focused digital solutions. 
-  I enjoy combining software engineering, UI/UX design, and modern technologies to develop practical applications that solve real-world problems.
+  <img src="https://www.gitskins.com/api/section/projects?username=eshansn&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178693805%3Fu%3D1bac58d7c47151c1497702a2d289a4b30522f6fd%26v%3D4" alt="eshansn projects visual" />
 </p>
 
----
+- [IPmonitor](https://github.com/eshansn/IPmonitor) · ★ 0
+- [IEEE-Student-Branch-of-KDU---WEBSITE-2.0](https://github.com/eshansn/IEEE-Student-Branch-of-KDU---WEBSITE-2.0) · ★ 0
+- [Numify](https://github.com/eshansn/Numify) · ★ 0 — A modern mathematics education platform offering structured courses, lessons, and learning resources
+- [easyassignments](https://github.com/eshansn/easyassignments) · ★ 0 — Easy Assignments LK is a responsive digital services platform built to help students, professionals,
+- [SCRIPT](https://github.com/eshansn/SCRIPT) · ★ 0
+- [StaySeek](https://github.com/eshansn/StaySeek) · ★ 0
 
-### 👨‍💻 About Me
+</details>
 
-- 🎓 Third-year ICT Undergraduate at General Sir John Kotelawala Defence University (KDU).
-- 💼 Currently working as a Software Engineering Intern.
-- 🔐 Exploring Cybersecurity and developing my expertise in secure software development.
-- 💡 Interested in Software Engineering, UI/UX Design, Full-Stack Development & Cybersecurity.
-- 🚀 Building real-world applications with modern frontend and backend technologies.
-- 📫 Reach me at **eshannethmina@ieee.org**
-- 🌐 Portfolio: **[eshannethmina.me](https://eshannethmina.me)**
-
----
-
-### 🤝 Connect with Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/eshan-nethmina-322b45300" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://www.facebook.com/eshan.nethmina" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
-  </a>
-  <a href="https://www.instagram.com/sandev.03" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-</p>
-
----
-
-### 💻 Tech Stack
-
-**Frontend Development**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,bootstrap,gsap" />
-</p>
-
-**Backend Development**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express" />
-</p>
-
-**Programming Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,dart" />
-</p>
-
-**Databases & Backend Services**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase" />
-</p>
-
-**Mobile Development**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart" />
-</p>
-
-**UI/UX & Creative Design**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=figma,ps,ai,framer" />
-</p>
-
-**Tools & Technologies**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,visualstudio" />
-</p>
-
-### 🚀 Areas of Interest
-
-- Software Engineering & System Architecture
-- Cybersecurity & Secure Application Development
-- Full-Stack Web Application Development
-- UI/UX Design & Interactive Experiences
-- Database Design & Management
-- Enterprise Application Development
-
----
-
-### 🛠️ What I'm Working Towards
-
-- Strengthening my expertise in Cybersecurity.
-- Developing secure and scalable applications using C# and ASP.NET Core.
-- Exploring enterprise-level software architecture and backend engineering.
-- Improving my knowledge of application security and system protection.
-- Building practical projects that combine engineering, security, and user experience.
-
----
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
 
 <p align="center">
-  <i>"Building technology with purpose, designing with users in mind, and engineering with security at the core."</i>
+  <img src="https://www.gitskins.com/api/section/stack?username=eshansn&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178693805%3Fu%3D1bac58d7c47151c1497702a2d289a4b30522f6fd%26v%3D4" alt="eshansn stack visual" />
 </p>
+
+</details>
+
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>11</b> public repositories, <b>0</b> stars, <b>319</b> contributions in the last year, a longest streak of <b>5</b> days and <b>1</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=eshansn&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178693805%3Fu%3D1bac58d7c47151c1497702a2d289a4b30522f6fd%26v%3D4" alt="eshansn stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=eshansn&theme=neon" alt="eshansn contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=eshansn&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178693805%3Fu%3D1bac58d7c47151c1497702a2d289a4b30522f6fd%26v%3D4" alt="eshansn social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>Eshan Sandev Nethmina · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
