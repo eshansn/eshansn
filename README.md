@@ -1,208 +1,326 @@
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=eshansn&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178693805%3Fu%3D1bac58d7c47151c1497702a2d289a4b30522f6fd%26v%3D4" alt="eshansn hero visual" />
+  <img src="https://www.gitskins.com/api/section/hero?username=eshansn&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178693805%3Fu%3D1bac58d7c47151c1497702a2d289a4b30522f6fd%26v%3D4" alt="Eshan Nethmina" />
+</p>
+
+<h1 align="center">Eshan Sandev Nethmina</h1>
+
+<h3 align="center">
+  Software Engineer | Cybersecurity Enthusiast | UI/UX Designer
+</h3>
+
+<p align="center">
+  Bridging Code, Creativity and Innovation
 </p>
 
 <p align="center">
-  <b>Eshan Sandev Nethmina</b>
-  <br/>
-  Software Engineer · Cybersecurity Enthusiast · UI/UX Designer
-  <br/>
-  <sub>Bridging technology, creativity and innovation.</sub>
+  <a href="https://github.com/eshansn">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/eshan-nethmina-322b45300/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.eshannethmina.me/">
+    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00FFCC" alt="Portfolio"/>
+  </a>
+  <a href="https://www.behance.net/eshannethmina">
+    <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/>
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/eshansn">GitHub</a> ·
-  <a href="https://www.eshannethmina.me/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/eshan-nethmina-322b45300/">LinkedIn</a> ·
-  <a href="https://www.behance.net/eshannethmina">Behance</a>
+  <img src="https://komarev.com/ghpvc/?username=eshansn&label=Profile+Views&color=00bfa6&style=flat-square" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/eshansn?label=Followers&style=flat-square&color=00bfa6" alt="GitHub Followers"/>
+  <img src="https://img.shields.io/github/stars/eshansn?label=Stars&style=flat-square&color=00bfa6" alt="GitHub Stars"/>
 </p>
+
+---
 
 <details open>
-<summary><b>👨‍💻 About me</b></summary>
+<summary><b>ABOUT ME</b></summary>
 <br/>
 
-I'm a Software Engineer, UI/UX Designer and ICT undergraduate passionate about building functional, secure and visually engaging digital solutions.
+I am a Software Engineer, UI/UX Designer and ICT undergraduate passionate about developing secure, functional and visually engaging digital solutions.
 
-I enjoy working across software development, cybersecurity, system infrastructure and creative design, combining technical problem-solving with user-centered thinking.
+My interests extend across full-stack development, cybersecurity, network infrastructure and creative design. I enjoy combining technical problem-solving with creativity to build meaningful digital experiences.
 
-- 💼 Software Engineer at Sri Lanka Coast Guard
-- 🎓 BT (Hons) in Information and Communication Technology at General Sir John Kotelawala Defence University
-- 🛡️ Interested in Cybersecurity and Network Infrastructure
-- 💻 Full-Stack, Desktop and Mobile Application Development
-- 🎨 UI/UX and Graphic Design
-- 🌱 Continuous learner and technology enthusiast
-- 📍 Sri Lanka
+| Category | Details |
+|---|---|
+| Profession | Software Engineer |
+| Education | BT (Hons) in Information and Communication Technology |
+| University | General Sir John Kotelawala Defence University |
+| Development | Full-Stack, Mobile and Desktop Applications |
+| Design | UI/UX and Graphic Design |
+| Interests | Cybersecurity, AI and Network Infrastructure |
+| Location | Sri Lanka |
 
 </details>
+
+---
 
 <details open>
-<summary><b>📌 Top projects</b></summary>
+<summary><b>FEATURED PROJECTS</b></summary>
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=eshansn&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178693805%3Fu%3D1bac58d7c47151c1497702a2d289a4b30522f6fd%26v%3D4" alt="eshansn projects visual" />
+  <img src="https://www.gitskins.com/api/section/projects?username=eshansn&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178693805%3Fu%3D1bac58d7c47151c1497702a2d289a4b30522f6fd%26v%3D4" alt="Featured Projects"/>
 </p>
 
-- **[IP Ping Monitor](https://github.com/eshansn/IPmonitor)**  
-  A Windows desktop network monitoring application featuring device availability tracking, real-time alerts, latency analytics and historical outage reports. Built with C# and .NET.
+### [IP Ping Monitor](https://github.com/eshansn/IPmonitor)
 
-- **[IEEE KDU Website 2.0](https://github.com/eshansn/IEEE-Student-Branch-of-KDU---WEBSITE-2.0)**  
-  A full-stack website and content management platform for the IEEE Student Branch of KDU, built with React, TypeScript, Node.js and MongoDB.
+A Windows desktop network monitoring application designed to track device availability, network connectivity and IP address status.
 
-- **[Numify](https://github.com/eshansn/Numify)**  
-  A mathematics education platform providing structured lessons, courses and digital learning resources.
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio&theme=dark" height="35" alt="C Sharp, .NET and Visual Studio"/>
+</p>
 
-- **[Easy Assignments LK](https://github.com/eshansn/easyassignments)**  
-  A responsive digital services platform offering documentation, creative design and web development solutions.
+### [IEEE KDU Website 2.0](https://github.com/eshansn/IEEE-Student-Branch-of-KDU---WEBSITE-2.0)
 
-- **[StaySeek](https://github.com/eshansn/StaySeek)**  
-  A cross-platform application project developed using Flutter and Dart.
+A modern web platform developed for the IEEE Student Branch of General Sir John Kotelawala Defence University.
 
-- **[Apple-Inspired Landing Page](https://github.com/eshansn/apple-styled-landingpage)**  
-  An interactive landing page inspired by Apple's visual design, featuring modern animations and scroll-based interactions.
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,html,css&theme=dark" height="35" alt="React, TypeScript, HTML and CSS"/>
+</p>
 
-</details>
+### [Numify](https://github.com/eshansn/Numify)
 
-<details>
-<summary><b>💼 Professional & leadership experience</b></summary>
-<br/>
+A modern mathematics education platform offering structured courses, lessons and digital learning resources.
 
-### Professional Experience
+### [Easy Assignments LK](https://github.com/eshansn/easyassignments)
 
-- **Software Engineer**  
-  Sri Lanka Coast Guard
+A responsive digital services platform designed to support students and professionals.
 
-### Leadership & Volunteering
+### [StaySeek](https://github.com/eshansn/StaySeek)
 
-- **Technical Activities Coordinator**  
-  IEEE Sri Lanka Section Student Activities Committee (SLSAC)
+A cross-platform mobile application project focused on modern application development and user experience.
 
-- **Public Visibility Vice Chair**  
-  IEEE Techverse Sri Lanka
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" height="35" alt="Flutter and Dart"/>
+</p>
 
-- **Webmaster**  
-  IEEE Student Branch of KDU
+### [SCRIPT](https://github.com/eshansn/SCRIPT)
 
-- **Advisor**  
-  IEEE Day 2026 & Xelerate 2026
+A software development project exploring programming and automation.
 
-- **Chair**  
-  Step Into Industry 4.0
-
-- **Zone B Design Lead**  
-  JamborIEEE 2025
-
-- **Designer**  
-  IEEE Computer Society Student Branch Chapter of KDU
-
-- **Designer**  
-  SEDS KDU
-
-- **Designer**  
-  BCS Student Chapter of KDU
-
-- **Co-Founder**  
-  ICT eTeam KDU
+<p align="center">
+  <a href="https://github.com/eshansn?tab=repositories">
+    <img src="https://img.shields.io/badge/View_All_Repositories-0D1117?style=for-the-badge&logo=github&logoColor=00FFCC" alt="View All Repositories"/>
+  </a>
+</p>
 
 </details>
 
-<details>
-<summary><b>🧰 Stack</b></summary>
+---
+
+<details open>
+<summary><b>TECHNOLOGY STACK</b></summary>
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=eshansn&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178693805%3Fu%3D1bac58d7c47151c1497702a2d289a4b30522f6fd%26v%3D4" alt="eshansn stack visual" />
+  <img src="https://www.gitskins.com/api/section/stack?username=eshansn&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178693805%3Fu%3D1bac58d7c47151c1497702a2d289a4b30522f6fd%26v%3D4" alt="Technology Stack"/>
 </p>
 
-### Programming Languages
+<h3 align="center">Programming Languages</h3>
 
-C# · JavaScript · TypeScript · Python · Java · C++ · Dart
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cs,js,ts,python,java,cpp,dart&theme=dark" alt="Programming Languages"/>
+</p>
 
-### Frontend Development
+<h3 align="center">Frontend Development</h3>
 
-React · Next.js · HTML5 · CSS3 · Tailwind CSS · Bootstrap · Vite · GSAP
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap,vite&theme=dark" alt="Frontend Development"/>
+</p>
 
-### Backend Development
+<h3 align="center">Backend Development</h3>
 
-ASP.NET Core · .NET · Node.js · Express.js · REST APIs
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=dotnet,nodejs,express&theme=dark" alt="Backend Development"/>
+</p>
 
-### Databases
+<h3 align="center">Databases & Cloud Services</h3>
 
-Microsoft SQL Server · MySQL · MongoDB · Firebase
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" alt="Microsoft SQL Server"/>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase&theme=dark" alt="MySQL, MongoDB and Firebase"/>
+</p>
 
-### Mobile & Desktop Development
+<h3 align="center">Mobile & Desktop Development</h3>
 
-Flutter · Dart · WPF · .NET
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,dotnet,cs&theme=dark" alt="Mobile and Desktop Development"/>
+</p>
 
-### Infrastructure & Development Tools
+<h3 align="center">Infrastructure & Operating Systems</h3>
 
-Linux · Ubuntu Server · Windows · Docker · Git · GitHub · Visual Studio · VS Code
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,docker&theme=dark" alt="Infrastructure and Operating Systems"/>
+</p>
 
-### UI/UX & Creative Design
+<h3 align="center">Development Tools</h3>
 
-Figma · Framer · Adobe Photoshop · Adobe Illustrator · Adobe Animate
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,visualstudio,vscode,postman,npm&theme=dark" alt="Development Tools"/>
+</p>
 
-### Areas of Interest
+<h3 align="center">UI/UX & Creative Design</h3>
 
-Cybersecurity · Network Infrastructure · System Administration · Artificial Intelligence · Software Architecture
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=figma,ps,ai,ae,pr&theme=dark" alt="Creative Design Tools"/>
+  <img src="https://cdn.simpleicons.org/framer/FFFFFF" width="40" height="40" alt="Framer"/>
+</p>
+
+<h3 align="center">Areas of Interest</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cybersecurity-0D1117?style=for-the-badge&logo=kalilinux&logoColor=00FFCC" alt="Cybersecurity"/>
+  <img src="https://img.shields.io/badge/Network_Infrastructure-0D1117?style=for-the-badge&logo=cisco&logoColor=00FFCC" alt="Network Infrastructure"/>
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-0D1117?style=for-the-badge&logo=tensorflow&logoColor=00FFCC" alt="Artificial Intelligence"/>
+  <img src="https://img.shields.io/badge/System_Administration-0D1117?style=for-the-badge&logo=linux&logoColor=00FFCC" alt="System Administration"/>
+  <img src="https://img.shields.io/badge/Software_Architecture-0D1117?style=for-the-badge&logoColor=00FFCC" alt="Software Architecture"/>
+</p>
 
 </details>
 
+---
+
 <details>
-<summary><b>🎓 Education & certifications</b></summary>
+<summary><b>PROFESSIONAL EXPERIENCE</b></summary>
+<br/>
+
+### Software Engineer
+
+**Sri Lanka Coast Guard**
+
+Areas of involvement:
+
+- Full-stack software development
+- Desktop and mobile application development
+- Database design and management
+- Server configuration and administration
+- Network infrastructure and monitoring
+- System testing and troubleshooting
+- UI/UX design and implementation
+
+</details>
+
+---
+
+<details>
+<summary><b>LEADERSHIP & VOLUNTEERING</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/IEEE-00629B?style=for-the-badge&logo=ieee&logoColor=white" alt="IEEE"/>
+  <img src="https://img.shields.io/badge/Leadership-0D1117?style=for-the-badge" alt="Leadership"/>
+  <img src="https://img.shields.io/badge/Public_Visibility-0D1117?style=for-the-badge" alt="Public Visibility"/>
+  <img src="https://img.shields.io/badge/Community_Development-0D1117?style=for-the-badge" alt="Community Development"/>
+</p>
+
+| Position | Organization / Initiative |
+|---|---|
+| Technical Activities Coordinator | IEEE Sri Lanka Section Student Activities Committee |
+| Public Visibility Vice Chair | IEEE Techverse Sri Lanka |
+| Webmaster | IEEE Student Branch of KDU |
+| Advisor | IEEE Day 2026 |
+| Advisor | Xelerate 2026 |
+| Chair | Step Into Industry 4.0 |
+| Zone B Design Lead | JamborIEEE 2025 |
+| Designer | IEEE Student Branch of KDU |
+| Designer | IEEE Computer Society Student Branch Chapter of KDU |
+| Designer | SEDS KDU |
+| Volunteer | BCS KDU |
+| Co-Founder | ICT eTeam KDU |
+
+### Additional Involvement
+
+- TechFest Sri Lanka
+- StudPro 8.0
+- Sri Lanka Section Young Professionals, Students and Women in Engineering Congress
+- Technical event organization
+- Public visibility and creative direction
+- Community engagement and professional development
+
+</details>
+
+---
+
+<details>
+<summary><b>EDUCATION & CERTIFICATIONS</b></summary>
 <br/>
 
 ### Education
 
 **General Sir John Kotelawala Defence University**
 
-BT (Hons) in Information and Communication Technology
+Bachelor of Technology (Honours) in Information and Communication Technology
 
 ### Certifications
 
-- Foundations of Cybersecurity — Google
-- Play It Safe: Manage Security Risks — Google
+<p>
+  <img src="https://img.shields.io/badge/Google-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google"/>
+  <img src="https://img.shields.io/badge/Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white" alt="Coursera"/>
+  <img src="https://img.shields.io/badge/University_of_Moratuwa-0D1117?style=for-the-badge" alt="University of Moratuwa"/>
+</p>
+
+- Foundations of Cybersecurity
+- Play It Safe: Manage Security Risks
 - Introduction to UX/UI Design
-- Python for Beginners — University of Moratuwa
-- Foundation of Project Management — University of Moratuwa
-- Web Design for Beginners — University of Moratuwa
+- Python for Beginners
+- Foundation of Project Management
+- Web Design for Beginners
 
 </details>
 
-<details>
-<summary><b>📊 By the numbers</b></summary>
+---
+
+<details open>
+<summary><b>GITHUB STATISTICS</b></summary>
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=eshansn&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178693805%3Fu%3D1bac58d7c47151c1497702a2d289a4b30522f6fd%26v%3D4" alt="eshansn stats visual" />
+  <img src="https://www.gitskins.com/api/section/stats?username=eshansn&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178693805%3Fu%3D1bac58d7c47151c1497702a2d289a4b30522f6fd%26v%3D4" alt="GitHub Statistics"/>
 </p>
 
 </details>
 
-<details>
-<summary><b>🟩 Activity</b></summary>
+---
+
+<details open>
+<summary><b>CONTRIBUTION ACTIVITY</b></summary>
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=eshansn&theme=neon" alt="eshansn contribution activity" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=eshansn&theme=neon" alt="GitHub Contribution Activity"/>
 </p>
 
 </details>
 
+---
+
 <details>
-<summary><b>👋 Say hello</b></summary>
+<summary><b>CONNECT WITH ME</b></summary>
 <br/>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=eshansn&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178693805%3Fu%3D1bac58d7c47151c1497702a2d289a4b30522f6fd%26v%3D4" alt="eshansn social visual" />
+  <img src="https://www.gitskins.com/api/section/social?username=eshansn&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F178693805%3Fu%3D1bac58d7c47151c1497702a2d289a4b30522f6fd%26v%3D4" alt="Social Links"/>
 </p>
 
 <p align="center">
-  <a href="https://www.eshannethmina.me/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/eshan-nethmina-322b45300/">LinkedIn</a> ·
-  <a href="https://www.behance.net/eshannethmina">Behance</a> ·
-  <a href="https://github.com/eshansn">GitHub</a> ·
-  <a href="mailto:eshannethmina@ieee.org">Email</a>
+  <a href="https://www.eshannethmina.me/">
+    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00FFCC" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/eshan-nethmina-322b45300/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/eshansn">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.behance.net/eshannethmina">
+    <img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance"/>
+  </a>
+  <a href="mailto:eshannethmina@ieee.org">
+    <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FFCC" alt="Email"/>
+  </a>
 </p>
 
 <p align="center">
@@ -211,8 +329,17 @@ BT (Hons) in Information and Communication Technology
 
 </details>
 
+---
+
 <p align="center">
-  <b>Code. Create. Innovate.</b>
+  <b>CODE. CREATE. INNOVATE.</b>
   <br/>
-  <sub>Eshan Sandev Nethmina · Powered by <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+  <sub>Engineering solutions. Designing experiences. Exploring possibilities.</sub>
+</p>
+
+<p align="center">
+  <sub>
+    Eshan Sandev Nethmina |
+    Powered by <a href="https://www.gitskins.com/readme-generator">GitSkins</a>
+  </sub>
 </p>
